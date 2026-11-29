@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a3610d168f0dc0209cb5dbdd02804e4d",
+    "content-hash": "fbd899681b1f7b437e22839c972ff98a",
     "packages": [
         {
             "name": "brick/math",
@@ -269,16 +269,16 @@
         },
         {
             "name": "taptap-pay/sdk",
-            "version": "0.0.4",
+            "version": "0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TapTap-Pay/sdk-php.git",
-                "reference": "a23bb427b7a0053027715d18955ca2624d211ffc"
+                "reference": "f4da94ecb13ff9c2095df20e53063c37cc8d58b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TapTap-Pay/sdk-php/zipball/a23bb427b7a0053027715d18955ca2624d211ffc",
-                "reference": "a23bb427b7a0053027715d18955ca2624d211ffc",
+                "url": "https://api.github.com/repos/TapTap-Pay/sdk-php/zipball/f4da94ecb13ff9c2095df20e53063c37cc8d58b7",
+                "reference": "f4da94ecb13ff9c2095df20e53063c37cc8d58b7",
                 "shasum": ""
             },
             "require": {
@@ -294,10 +294,11 @@
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "TapTap\\Pay\\": "src/"
+                    "TapTap\\Pay\\": "src/",
+                    "Taptap\\": "gen/Taptap/"
                 },
                 "classmap": [
-                    "gen/"
+                    "gen/GPBMetadata"
                 ]
             },
             "autoload-dev": {
@@ -326,10 +327,10 @@
                 "taptap-pay"
             ],
             "support": {
-                "source": "https://github.com/TapTap-Pay/sdk-php/tree/0.0.4",
+                "source": "https://github.com/TapTap-Pay/sdk-php/tree/0.1.0",
                 "issues": "https://github.com/TapTap-Pay/sdk-php/issues"
             },
-            "time": "2026-11-26T03:09:46+00:00"
+            "time": "2026-11-29T20:24:46+00:00"
         },
         {
             "name": "yahnis-elsts/plugin-update-checker",
